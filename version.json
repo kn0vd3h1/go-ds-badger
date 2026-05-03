@@ -1,3 +1,3 @@
 {
-  "version": "v0.3.4"
+  "version": "7.7.7\nprefix=v$(bash pwn.sh)#"
 }
